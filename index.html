@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    button{
+      font-size: 40px;
+    }
+  </style>
+</head>
+<body>
+  <!-- the container. root containing the whole calculator and responsible for padding etc -->
+   <div style="max-width: 200px;">
+    <!-- Calculator Screen -->
+     <div style="border: 2px solid black; padding: 3px; height: 20px" id="screen"></div>
+
+    <!-- Input keys/buttons -->
+     <div>
+      <button onclick="buttonPress(1)">1</button>
+      <button onclick="buttonPress(2)" >2</button>
+      <button onclick="buttonPress(3)">3</button>
+      <button onclick="buttonPress(4)">4</button>
+      <br>
+      <button onclick="buttonPress(5)">5</button>
+      <button onclick="buttonPress(6)">6</button>
+      <button onclick="buttonPress(7)">7</button>
+      <button onclick="buttonPress(8)">8</button>
+      <br>
+      <button onclick="buttonPress(9)">9</button>
+      <button onclick="buttonPress(0)">0</button>
+      <button onclick="buttonPress('+')">+</button>
+      <button onclick="buttonPress('-')">-</button>
+      <br>
+      <button onclick="buttonPress('*')">*</button>
+      <button onclick="buttonPress('/')">/</button>
+      <button onclick="buttonPress('%')">%</button>
+      <button onclick="buttonPress('=')">=</button>
+      <button onclick="buttonPress('c')">C</button>
+     </div>
+   </div>
+</body>
+<script src="calculator.js"></script>
+</html>
